@@ -85,6 +85,10 @@ blockquote { margin: 0; font-size: clamp(32px, 4.5vw, 60px); font-weight: 780; l
 .download { padding-block: 130px; text-align: center; }
 .download h2 { margin: 0 auto 34px; font-size: clamp(45px, 7vw, 90px); line-height: .94; letter-spacing: -.06em; }
 .download .section-kicker { color: var(--orange); }
+.support-coffee { margin-top: 56px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.support-coffee p { margin: 0; color: var(--muted); }
+.button-coffee { background: #ffdd00; color: #16110e; }
+.button-coffee:hover { background: #ffe74d; }
 .site-footer { border-top: 1px solid var(--line); color: var(--soft); font-size: 12px; }
 .footer-inner { display: flex; justify-content: space-between; gap: 20px; padding-block: 24px; }
 .footer-inner div { display: flex; gap: 18px; }
